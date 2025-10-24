@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MyApp</string>
+    <string name="button_continue">Continue</string>
+    <string name="button_skip">Skip</string>
+    <string name="title_correct">Correct!</string>
+    <string name="description_text_close_image_button">close_image_button</string>
+    <string name="description_text_correct_answer_icon">correct answer icon</string>
+    <string name="variant_value3" translatable="false">Галактика</string>
+    <string name="variant_number_3" translatable="false">3</string>
+    <string name="variant_number_4" translatable="false">4</string>
+    <string name="variant_number_2" translatable="false">2</string>
+    <string name="variant_number_1" translatable="false">1</string>
+    <string name="variant_value4" translatable="false">Утюг</string>
+    <string name="variant_value2" translatable="false">Сон</string>
+    <string name="variant_value1" translatable="false">Сломать</string>
+    <string name="title_wrong">Wrong!</string>
+</resources>

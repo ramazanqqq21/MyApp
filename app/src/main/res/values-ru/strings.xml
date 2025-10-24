@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyApp</string>
+    <string name="button_continue">Продолжить</string>
+    <string name="button_skip">Пропустить</string>
+    <string name="title_correct">Правильно!</string>
+    <string name="description_text_close_image_button">изображение_закрывающей_кнопки</string>
+    <string name="description_text_correct_answer_icon">изображение значка правильного ответа</string>
+    <string name="title_wrong">Не правильно!</string>
+</resources>
